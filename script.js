@@ -21,3 +21,8 @@ function singbtn(){
 
 body_control.addEventListener('click' , singbtn);
 
+
+
+let name = prompt("Enter your name:");
+let profaction = prompt("Enter your profaction:")
+alert(`Hello, \n${name} \n Your profaction is *${profaction}*`)
